@@ -15,11 +15,11 @@ AGPLv3ライセンスで公開しています。<br>
 こんな感じです。<br>
 OSSプロジェクトで公開しようかなー、と<br>
 
-仕様
-Python3
-Django
-jquery 3.6.1
-jquery-ui
-
-仕様アイコンサイト
+仕様<br>
+Python3<br>
+Django<br>
+jquery 3.6.1<br>
+jquery-ui<br>
+<br>
+使用アイコンサイト<br>
 https://icooon-mono.com/license/
