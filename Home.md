@@ -37,10 +37,10 @@ Github Arctic Vaultに選ばれました！ありがとうございました。(
 <br>2021年の人類からメッセージをもらいました「いぬ。」だそうです
 <br>シベリアンハスキーはまだ絶滅していませんか・・・？(´・ω・｀)
 <br>
-現状動かしてるURL<br>
+【本稼働してるURL】<br>
 https://memspider.com/<br>
 <br>
-仕様<br>
+【仕様】<br>
 Python3<br>
 Django<br>
 jquery 3.6.1<br>
