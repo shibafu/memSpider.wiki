@@ -17,7 +17,7 @@ AGPLv3ライセンスで公開しています。<br>
 OSSプロジェクトで公開しようかなー、と<br>
 <br>
 【追記】20210622<br>
-Github Arcic Vaultに選ばれました！ありがとうございました。(*^-^*)
+Github Arctic Vaultに選ばれました！ありがとうございました。(*^-^*)
 <br>
 現状動かしてるURL<br>
 https://memspider.com/<br>
