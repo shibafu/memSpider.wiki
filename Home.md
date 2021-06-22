@@ -15,7 +15,13 @@ AGPLv3ライセンスで公開しています。<br>
 <br>
 こんな感じです。<br>
 OSSプロジェクトで公開しようかなー、と<br>
-
+<br>
+【追記】20210622<br>
+Github Arcic Vaultに選ばれました！ありがとうございました。(*^-^*)
+<br>
+現状動かしてるURL<br>
+https://memspider.com/<br>
+<br>
 仕様<br>
 Python3<br>
 Django<br>
